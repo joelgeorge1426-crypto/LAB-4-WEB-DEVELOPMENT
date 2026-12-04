@@ -1,10 +1,10 @@
 
 // Quiz questions and answers
 let quizQuestions = [
-    { question: "What is the capital of India?", answer: "delhi" },
+    { question: "What is the capital of Fran?ce", answer: "apris" },
     { question: "Which planet is known as the Red Planet?", answer: "mars" },
-    { question: "What is 5 + 7?", answer: "12" },
-    { question: "Who is the President of Russia?", answer: "vladimir putin" },
+    { question: "What is 8 - 7?", answer: "1" },
+    { question: "Name National Animal?", answer: "Tiger" },
     { question: "Which language is used for web development?", answer: "javascript" }
 ];
 
